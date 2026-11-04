@@ -5,7 +5,11 @@
 
 <p align="center">
   <a href="https://www.wu.ac.th/" target="_blank">
-    <img src="assets/walailak_logo.svg" alt="Walailak University" height="42" />
+    <img src="assets/walailak_logo.png" alt="Walailak University" height="42" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://informatics.wu.ac.th/" target="_blank">
+    <img src="assets/informatics_logo.png" alt="School of Informatics" height="42" />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.phukethospital.com/" target="_blank">
@@ -45,9 +49,9 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=trpxmac&layout=compact&hide=html,css&bg_color=0d1117&text_color=94a3b8&title_color=10b981&border_color=30363d" alt="Most Used Languages" height="165" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=trpxmac&layout=compact&hide=html,css&bg_color=0d1117&text_color=94a3b8&title_color=10b981&border_color=30363d" alt="Most Used Languages" height="165" />
   &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api?username=trpxmac&show_icons=true&bg_color=0d1117&text_color=94a3b8&title_color=10b981&border_color=30363d&icon_color=10b981" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=trpxmac&show_icons=true&bg_color=0d1117&text_color=94a3b8&title_color=10b981&border_color=30363d&icon_color=10b981" alt="GitHub Stats" height="165" />
 </p>
 
 ---
