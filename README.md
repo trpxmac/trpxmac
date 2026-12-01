@@ -20,6 +20,7 @@
 🎓 **B.Sc. in Information Technology and Digital Innovation** — *Walailak University*  
 🏥 **Cooperative Education Intern (30 Weeks / 2 Semesters)** — *Medical Informatics Development, Bangkok Hospital Siriroj (BDMS Group)*  
 🗓️ **Internship Period:** *20 April – 13 November 2026 (20 เมษายน – 13 พฤศจิกายน 2569)*  
+🚀 **Status:** *Open to Work — Junior Full-Stack / Frontend / Backend Developer*  
 
 [![Portfolio Website](https://img.shields.io/badge/🌐_Portfolio_Website-trpxmac.github.io-10B981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://trpxmac.github.io/)
 [![Email](https://img.shields.io/badge/Email-telpls50%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:telpls50@gmail.com)
@@ -71,12 +72,17 @@
 > • **ศึกษาดูงาน GoSoft (CP ALL), Bitkub & DigiTech ASEAN Thailand 2024:** ศึกษาดูงาน Enterprise Architecture, FinTech/Web3 และนวัตกรรมดิจิทัลระดับนานาชาติ (21–23 พ.ย. 2567) • [🏛️ ข่าวกิจกรรมทางการ ม.วลัยลักษณ์](https://informatics.wu.ac.th/เปิดโลกเทคโนโลยี-นักศึก/)  
 > *(🌐 ชมภาพถ่ายบรรยากาศจริงทั้งหมดได้ที่ [trpxmac.github.io/#activities](https://trpxmac.github.io/#activities))*
 
+#### ⚙️ Clinical Development & Agile Collaboration Workflow
+```text
+[01. Clinical Discovery] ➔ [02. Co-Design & Prototyping] ➔ [03. Full-Stack Build & PDPA] ➔ [04. Iterative LINE UAT] ➔ [05. Production Handover]
+```
+
 ### 👤 1. Solo Projects (ออกแบบและพัฒนาเดี่ยวแบบ End-to-End ครบวงจร)
 
 | โครงการ (Project) | รายละเอียดและจุดเด่นของระบบ (Key Highlights) | Tech Stack | ลิงก์ (Repository) |
 | :--- | :--- | :--- | :---: |
 | **1. Hospital Cost Estimation MVP**<br>*(ระบบประเมินค่ารักษาพยาบาลและเวชภัณฑ์)* | • ประเมินค่ารักษาผู้ป่วยเคมีบำบัดและเวชภัณฑ์ แยกตามสิทธิ์การรักษา 4 ประเภท (`OPD`, `IPD`, `OPDTR`, `IPDTR`)<br>• ระบบจัดชุดรายการยาและหัตถการ (`Item Set Folding`) คำนวณสัดส่วนค่าใช้จ่ายอัตโนมัติ<br>• รองรับ **Offline Fallback (LocalStorage) & Auto-Migration** ซิงค์ข้อมูลขึ้น PostgreSQL ทันทีเมื่อออนไลน์ พร้อมออกใบประเมินราคา PDF | `React 18` `Vite` `Tailwind v4` `Node.js` `Express` `PostgreSQL` `Puppeteer` `Vitest` | [🔗 View Repo](https://github.com/trpxmac/cost-estimation-mvp) |
-| **2. Doctor Leave @ LINE OA**<br>*(ระบบแจ้งลาและอนุมัติวันลาแพทย์ผ่าน LINE)* | • ยื่นใบลาผ่าน **LINE LIFF Mobile UI** ภายใน 60 วินาที พร้อมตรวจสอบโควตาแพทย์รายแผนกแบบเรียลไทม์<br>• แจ้งเตือนและกดอนุมัติ **1-Click Approve** ผ่าน **LINE Flex Message แบบ 1-on-1** (ยึดหลัก PDPA 100% ไม่ส่งเข้ากลุ่มรวม)<br>• ระบบจัดการลาฉุกเฉิน (`Same-Day Emergency Leave`), Web Admin Portal และบันทึก **Audit Trail** ทุกขั้นตอน | `React 19` `Vite` `Tailwind CSS` `LINE LIFF` `LINE Messaging API` `Express 5` `Supabase (PostgreSQL)` | [🔗 View Repo](https://github.com/trpxmac/doctor-leave-line) |
+| **2. Doctor Leave @ LINE OA**<br>*(ระบบแจ้งลาและอนุมัติวันลาแพทย์ผ่าน LINE)* | • ยื่นใบลาผ่าน **LINE LIFF Mobile UI** ภายใน 60 วินาที พร้อมตรวจสอบโควตาแพทย์รายแผนกแบบเรียลไทม์<br>• แจ้งเตือนและกดอนุมัติ **1-Click Approve** ผ่าน **LINE Flex Message แบบ 1-on-1** (ยึดหลัก PDPA 100% ไม่ส่งเข้ากลุ่มรวม)<br>• ระบบจัดการลาฉุกเฉิน (`Same-Day Emergency Leave`), Web Admin Portal และบันทึก **Audit Trail** ทุกขั้นตอน *(🔒 Sanitized Public Demo)* | `React 19` `Vite` `Tailwind CSS` `LINE LIFF` `LINE Messaging API` `Express 5` `Supabase (PostgreSQL)` | [🔗 View Demo Repo](https://github.com/trpxmac/doctor-leave-line-demo) |
 | **3. iPad Document e-Sign Pipeline**<br>*(ระบบลงนามเอกสารดิจิทัลบน iPad เชื่อมต่อ HIS/EHR)* | • ระบบลงลายมือชื่อดิจิทัลบน iPad (รองรับ Apple Pencil) เชื่อมโยงระบบโรงพยาบาล **iMed (HIS)** และ **EDSCare (EHR Archive)**<br>• สถาปัตยกรรม **Pure PDF Vector Pipeline** ไฟล์คมชัดขนาดเล็ก (~14–300 KB)<br>• บริการสกัดข้อมูลดิจิทัลจากใบประเมินราคาด้วย Python (`PyMuPDF`) คำนวณเงินมัดจำ 80% อัตโนมัติ พร้อมฝัง Audit Trail ลายเซ็นตามกฎหมาย | `React 18` `Vite` `Tailwind v4` `Python` `PyMuPDF` `jsPDF` `Signature Pad` | [🔗 View Repo](https://github.com/trpxmac/ipad-document-sign) |
 | **4. Nurse Scheduling MVP**<br>*(ระบบจัดตารางเวรพยาบาลอัจฉริยะ)* | • ระบบช่วยจัดตารางเวรพยาบาลรายเดือนอัตโนมัติ (**AI Auto-Scheduling**) ตามเงื่อนไขและโควตาเวร (เช้า/บ่าย/ดึก)<br>• มุมมองปฏิทินแบบ **Ultra-Compact Monthly Roster** และตารางเวรรายบุคคล ดูภาพรวมทั้งตึกได้ในหน้าจอเดียว<br>• คำนวณชั่วโมงทำงานและ OT เปรียบเทียบกับเป้าหมายอัตโนมัติ พร้อมระบบสั่งพิมพ์รายงาน PDF | `React 19` `Vite` `Node.js` `Express 5` `PostgreSQL` `Recharts` | [🔗 View Repo](https://github.com/trpxmac/nurse-scheduling-mvp) |
 
@@ -96,7 +102,7 @@
 - 🌐 **Portfolio Website (รวมภาพหน้าจอและรายละเอียดทั้ง 6 ระบบ):** [https://trpxmac.github.io/](https://trpxmac.github.io/)
 - 👤 **Solo Projects:**
   - 🏥 [https://github.com/trpxmac/cost-estimation-mvp](https://github.com/trpxmac/cost-estimation-mvp) — *Hospital Cost Estimation System*
-  - 💬 [https://github.com/trpxmac/doctor-leave-line](https://github.com/trpxmac/doctor-leave-line) — *Doctor Leave @ LINE OA (LIFF & Admin Portal)*
+  - 💬 [https://github.com/trpxmac/doctor-leave-line-demo](https://github.com/trpxmac/doctor-leave-line-demo) — *Doctor Leave @ LINE OA (Sanitized Public Showcase — LIFF & Admin Portal)*
   - ✍️ [https://github.com/trpxmac/ipad-document-sign](https://github.com/trpxmac/ipad-document-sign) — *iPad Document e-Sign Pipeline (HIS/EHR Integration)*
   - 📅 [https://github.com/trpxmac/nurse-scheduling-mvp](https://github.com/trpxmac/nurse-scheduling-mvp) — *Intelligent Nurse Roster & Shift Scheduling*
 - 👥 **Team Projects:**
