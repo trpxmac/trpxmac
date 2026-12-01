@@ -26,7 +26,7 @@
 [![Email](https://img.shields.io/badge/Email-telpls50%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:telpls50@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-trpxmac-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/trpxmac)
 
-> 🌐 **ดูเว็บไซต์ Portfolio ฉบับเต็ม (พร้อมภาพหน้าจอ UI จริงทั้ง 6 ระบบ):** **[https://trpxmac.github.io/](https://trpxmac.github.io/)**
+<p>🌐 <strong>ดูเว็บไซต์ Portfolio ฉบับเต็ม (6 ระบบโรงพยาบาล + 2 โปรเจกต์ AI ส่วนตัว):</strong> <a href="https://trpxmac.github.io/"><strong>https://trpxmac.github.io/</strong></a></p>
 
 </div>
 
@@ -45,14 +45,12 @@
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
   <img src="https://img.shields.io/badge/LINE_LIFF_&_Messaging_API-00C300?style=for-the-badge&logo=line&logoColor=white" alt="LINE API" />
+  <img src="https://img.shields.io/badge/Chrome_MV3-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome MV3" />
+  <img src="https://img.shields.io/badge/YOLOv11-111F68?style=for-the-badge&logo=yolo&logoColor=white" alt="YOLOv11" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=trpxmac&layout=compact&hide=html,css&bg_color=0d1117&text_color=94a3b8&title_color=10b981&border_color=30363d" alt="Most Used Languages" height="165" />
-  &nbsp;&nbsp;
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=trpxmac&show_icons=true&include_all_commits=true&hide=stars,prs,issues,contribs&bg_color=0d1117&text_color=94a3b8&title_color=10b981&border_color=30363d&icon_color=10b981" alt="GitHub Stats" height="165" />
 </p>
 
 ---
