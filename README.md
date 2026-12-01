@@ -97,14 +97,26 @@
 
 ---
 
+### 🧪 3. Personal & AI Projects (โปรเจกต์ส่วนตัวและ AI / Computer Vision)
+
+| โครงการ (Project) | รายละเอียดและจุดเด่นของระบบ (Key Highlights) | Tech Stack | ลิงก์ (Repository) |
+| :--- | :--- | :--- | :---: |
+| **7. Elderly Fall Detection AI**<br>*(ระบบ AI ตรวจจับการหกล้มผู้สูงอายุผ่านกล้อง RTSP)* | • ตรวจจับท่าทางแบบเรียลไทม์ด้วย **YOLOv11-Pose** + **PyAV RTSP Stream** พร้อมตัวกรองเฟรมภาพเสีย (`is_frame_clean`) และ MediaPipe Baseline<br>• ตรรกะยืนยัน 2 ระดับ (`Sudden Fall 2.0s` / `Slow Lying 4.0s`) คู่ระบบ **Safe Zone** รอบเตียง/โซฟา เพื่อลด False Alarm<br>• เข้ารหัสคลิปเหตุการณ์ **FFmpeg H.264** (`faststart`) ส่ง Snapshot + คลิปวิดีโอเข้า Telegram ทันที *(🔒 Sanitized & Config via `.env`)* | `Python` `YOLOv11-Pose` `OpenCV` `PyAV` `FFmpeg` `MediaPipe` `Telegram API` | [🔗 View Repo](https://github.com/trpxmac/elderly-fall-detection-ai) |
+| **8. Thai Manga Translator**<br>*(Chrome Extension MV3 แปลมังงะด้วย Gemini Vision AI)* | • ส่วนขยาย **Manifest V3** แบบ Standalone (ไม่ต้องมี Backend) แปลภาพมังงะด้วย **Gemini Vision AI** พร้อมวาดคำแปลทับบน **HTML5 Canvas**<br>• สถาปัตยกรรม **Offscreen Background Queue** รองรับการอ่านต่อเนื่องทั้ง Side Panel และ In-Page Theater Mode<br>• มีชุดทดสอบอัตโนมัติ **106+ Unit Tests (`node:test`)** และ **Playwright Chromium E2E Suites** | `JavaScript (ES6+)` `Chrome MV3` `Gemini Vision AI` `HTML5 Canvas` `Offscreen API` `Playwright` | [🔗 View Repo](https://github.com/trpxmac/manga-translator) |
+
+---
+
 ## 📌 Quick Links (รวมลิงก์เว็บไซต์ Portfolio และโปรเจกต์ทั้งหมด)
 
-- 🌐 **Portfolio Website (รวมภาพหน้าจอและรายละเอียดทั้ง 6 ระบบ):** [https://trpxmac.github.io/](https://trpxmac.github.io/)
-- 👤 **Solo Projects:**
+- 🌐 **Portfolio Website (รวมภาพหน้าจอและรายละเอียดทั้ง 8 ระบบ):** [https://trpxmac.github.io/](https://trpxmac.github.io/)
+- 👤 **Solo Projects (Internship):**
   - 🏥 [https://github.com/trpxmac/cost-estimation-mvp](https://github.com/trpxmac/cost-estimation-mvp) — *Hospital Cost Estimation System*
   - 💬 [https://github.com/trpxmac/doctor-leave-line-demo](https://github.com/trpxmac/doctor-leave-line-demo) — *Doctor Leave @ LINE OA (Sanitized Public Showcase — LIFF & Admin Portal)*
   - ✍️ [https://github.com/trpxmac/ipad-document-sign](https://github.com/trpxmac/ipad-document-sign) — *iPad Document e-Sign Pipeline (HIS/EHR Integration)*
   - 📅 [https://github.com/trpxmac/nurse-scheduling-mvp](https://github.com/trpxmac/nurse-scheduling-mvp) — *Intelligent Nurse Roster & Shift Scheduling*
-- 👥 **Team Projects:**
+- 👥 **Team Projects (Internship):**
   - 📦 [https://github.com/FEEKNK/BSI-Stock](https://github.com/FEEKNK/BSI-Stock) — *Hospital Inventory & Barcode Management System*
   - 🏃 [https://github.com/FEEKNK/HeightGrowthApp](https://github.com/FEEKNK/HeightGrowthApp) — *GrowthFit: Kids Physical Fitness Screening System*
+- 🧪 **Personal & AI Projects:**
+  - 🩺 [https://github.com/trpxmac/elderly-fall-detection-ai](https://github.com/trpxmac/elderly-fall-detection-ai) — *Elderly Fall Detection AI (YOLOv11-Pose + RTSP + Telegram)*
+  - 🧩 [https://github.com/trpxmac/manga-translator](https://github.com/trpxmac/manga-translator) — *Thai Manga Translator (Chrome Extension MV3 + Vision AI)*
